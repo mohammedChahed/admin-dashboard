@@ -1,0 +1,16 @@
+
+@import "tailwindcss";
+
+.home::-webkit-scrollbar {
+  width: 6px;
+}
+.home::-webkit-scrollbar-thumb {
+  background: #253662;
+  border-radius: 10px;
+}
+table th{
+  padding: 10px;
+}
+table td{
+  padding: 20px;
+}
